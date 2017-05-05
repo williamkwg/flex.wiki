@@ -58,7 +58,7 @@
 详情可查看 [justify-content 示例代码](../lesson/lesson3.html)， 效果如下图：
  
 
-![flex-direction 属性示例效果图](../images/justify-content1.png)
+![flex-direction 属性示例效果图](flex/images/flex-wrap1.png)
 ![flex-direction 属性示例效果图](../images/justify-content2.png)
 ![flex-direction 属性示例效果图](../images/justify-content3.png)
 ![flex-direction 属性示例效果图](../images/justify-content4.png)
