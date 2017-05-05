@@ -29,7 +29,7 @@
 详情可查看 [flex-direction 示例代码](../lesson/lesson1.html)， 效果如下图：
  
 
-![flex-direction 属性示例效果图](../images/flex-direction属性.png)
+![flex-direction 属性示例效果图](https://github.com/williamkwg/flex/images/flex-direction属性.png)
 
 ##### 3.2 flex-wrap属性  
 > 语法：`flex-wrap: wrap | nowrap | wrap-reverse;`  
