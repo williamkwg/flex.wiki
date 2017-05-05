@@ -61,7 +61,7 @@
 ![flex-direction 属性示例效果图](flex/images/flex-wrap1.png)
 ![flex-direction 属性示例效果图](../images/justify-content2.png)
 ![flex-direction 属性示例效果图](../images/justify-content3.png)
-![flex-direction 属性示例效果图](../images/justify-content4.png)
+![flex-direction 属性示例效果图](https://github.com/williamkwg/flex/blob/master/images/flex-wrap1.png)
 
 
 
