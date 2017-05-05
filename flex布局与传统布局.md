@@ -1,4 +1,4 @@
-##flex布局与传统布局##
+## flex布局与传统布局 ##
 
 * css中最重点的内容莫过于layout, css布局基于[盒模型](http://baike.baidu.com/link?url=pHH5DTPKpgl0NlSCstelGkFUNoSV_j7MuOjXhTMc_-xla04PWz3IqeHLtS0GbpEk3vn4oICmkfWxdmO8hhOvTdOra-OyVgEQjXzdiJLYo08BtKhwGqZ6_BHNBmfJSONP)；
 * 布局有文档流布局、定位布局、浮动布局、表格布局、flex布局5种；
@@ -11,12 +11,12 @@ flex布局的诞生是W3C于2009年提出的一种新的布局方案，意在解
 小插曲：下面简单介绍下盒模型，详情请看[W3C官方文档](http://www.w3school.com.cn/css/css_boxmodel.asp)。
 
 盒模型有标准盒模型 和IE盒模型之分，2种盒模型的主要区别在于元素的width 和height 上（**W3C盒模型认为**：*元素的with和height属性仅仅指content area。*  
-**IE盒模型认为**：*元素的with和height属性 由content area + padding + border组成*）
+** IE盒模型认为 **：*元素的with和height属性 由content area + padding + border组成*）
 
-**W3C盒模型：**  
+** W3C盒模型：**  
 元素宽 = width + left padding + right padding + left border + right border + left margin + right margin  
 元素高 = height + top padding + bottom padding + top border + bottom border + top margin + bottom margin  
-**IE盒模型：**  
+** IE盒模型： **  
 元素宽 = left margin + width + right margin  
 元素高 = +top margin + height + bottom margin
 
