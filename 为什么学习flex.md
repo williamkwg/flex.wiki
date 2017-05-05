@@ -31,15 +31,15 @@ flex是Flexible Box的简称，指`弹性布局`其实flex也只是一种布局�
  所以flex兼容性写法也很简单，加上 *浏览器前缀* 即可。  
  
  ```css
- .flex-box-demo {
- 		display: -ms-flexbox;	 
-		display: -webkit-flex;  
-		display: flex;
-		-webkit-flex-wrap: wrap;
-		-moz-flex-wrap: wrap;
-		-ms-flex-wrap: wrap;
-		-o-flex-wrap: wrap;
-		flex-wrap: wrap;
+ .flex-box-demo {  
+    display: -ms-flexbox;	 
+	display: -webkit-flex;  
+	display: flex;
+	-webkit-flex-wrap: wrap;
+	-moz-flex-wrap: wrap;
+	-ms-flex-wrap: wrap;
+	-o-flex-wrap: wrap;
+	flex-wrap: wrap;
  }```
  
 
