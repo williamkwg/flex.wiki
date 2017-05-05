@@ -26,10 +26,10 @@
 > * column: 表示主轴方向为垂直方向，起点在上;  
 > * column-reverse: 表示主轴方向为垂直方向，起点在下;  
 
-详情可查看 [flex-direction 示例代码](../lesson/lesson1.html)， 效果如下图：
+详情可查看 [flex-direction 示例代码](https://github.com/williamkwg/flex/blob/master/lesson/lesson1.html)， 效果如下图：
  
 
-![flex-direction 属性示例效果图](https://github.com/williamkwg/flex/images/flex-direction属性.png)
+![flex-direction 属性示例效果图](https://github.com/williamkwg/flex/blob/master/images/flex-direction属性.png)
 
 ##### 3.2 flex-wrap属性  
 > 语法：`flex-wrap: wrap | nowrap | wrap-reverse;`  
@@ -39,11 +39,11 @@
 > * nowrap: 表示所有项目排列在主轴方向的一行上，不换行显示，多出的项目会超出容器范围进行显示;   
 > * wrap-reverse: 表示项目自动换行显示，和wrap的区别是，项目第一行在交叉轴的终点，末行在交叉轴的终点;
 
-详情可查看 [flex-wrap示例代码](../lesson/lesson2.html)， 效果如下图：  
+详情可查看 [flex-wrap示例代码](https://github.com/williamkwg/flex/blob/master/lesson/lesson2.html)， 效果如下图：  
 
-![flex-wrap 属性示例效果图](../images/flex-wrap1.png)
-![flex-wrap 属性示例效果图](../images/flex-wrap2.png)
-![flex-wrap 属性示例效果图](../images/flex-wrap3.png)
+![flex-wrap 属性示例效果图](https://github.com/williamkwg/flex/blob/master/images/flex-wrap1.png)
+![flex-wrap 属性示例效果图](https://github.com/williamkwg/flex/blob/master/images/flex-wrap2.png)
+![flex-wrap 属性示例效果图](https://github.com/williamkwg/flex/blob/master/images/flex-wrap3.png)
 
 ##### 3.3 justify-content属性  
 > 语法：`justify-content: flex-start | flex-end | center | space-between | space-around;`  
@@ -55,13 +55,13 @@
 > * space-between: 表示各个项目在主轴线上两端对齐 ==> 项目之间的间隔都相等; 
 > * space-around: 表示各个项目在主轴线上等分布(均匀分布),即项目左右两边留白相同 ==> 每个项目两侧的间隔相等，项目之间的间隔比项目与边框的间隔大一倍; 
 
-详情可查看 [justify-content 示例代码](../lesson/lesson3.html)， 效果如下图：
+详情可查看 [justify-content 示例代码](https://github.com/williamkwg/flex/blob/master/lesson/lesson3.html)， 效果如下图：
  
 
-![flex-direction 属性示例效果图](flex/images/flex-wrap1.png)
-![flex-direction 属性示例效果图](../images/justify-content2.png)
-![flex-direction 属性示例效果图](../images/justify-content3.png)
-![flex-direction 属性示例效果图](https://github.com/williamkwg/flex/blob/master/images/flex-wrap1.png)
+![flex-direction 属性示例效果图](https://github.com/williamkwg/flex/blob/master/images/justify-content1.png)
+![flex-direction 属性示例效果图](https://github.com/williamkwg/flex/blob/master/images/justify-content2.png)
+![flex-direction 属性示例效果图](https://github.com/williamkwg/flex/blob/master/images/justify-content3.png)
+![flex-direction 属性示例效果图](https://github.com/williamkwg/flex/blob/master/images/justify-content4.png)
 
 
 
